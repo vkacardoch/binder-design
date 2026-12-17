@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+*.pt
+*.ckpt
+*.safetensors
+data/raw/
+results/**/trajectories/
+*.log
+.DS_Store
+Thumbs.db
